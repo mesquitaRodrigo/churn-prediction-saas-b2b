@@ -221,3 +221,4 @@ Desenvolvido como projeto de portfólio em Data Science & Machine Learning.
 ## 🤝 Contribuições
 
 Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou pull requests.
+# churn-prediction-saas-b2b
