@@ -11,6 +11,8 @@ Este projeto utiliza **Machine Learning** para identificar clientes SaaS B2B com
 
 **Stack:** Python · Pandas · SQL (SQLite) · Scikit-Learn · SHAP · Matplotlib · Seaborn
 
+> ⚠️ **Sobre os dados:** os clientes são sintéticos e o rótulo de churn é gerado por uma regra conhecida (plano, inatividade, NPS, reclamações, logins e tempo de contrato). Por isso, o SHAP aqui valida que o pipeline aprende a regra — ele não descobre causas reais de churn. As métricas abaixo devem ser lidas nesse contexto.
+
 ---
 
 ## 🎯 Objetivo
@@ -87,14 +89,18 @@ Features derivadas criadas para o modelo:
 ## 📈 Resultados
 
 ### Métricas do Modelo
-- **ROC-AUC (CV)**: 0.690 ± 0.009
+- **ROC-AUC (CV)**: 0.690 ± 0.009 (validação cruzada calculada sobre a base inteira, incluindo o teste)
 - **ROC-AUC (Test)**: 0.671
+- **Acurácia (Test)**: 0.62
+- **Churn — Precisão / Recall / F1 (Test)**: 0.49 / 0.59 / 0.54
 - **Taxa de Churn**: 36.7%
 
 ### Impacto de Negócio
 - **Receita total em risco**: R$ 9.09M/ano
 - **Clientes em alto risco**: 483
 - **Clientes em risco médio/alto**: 1,546
+
+> Os valores de receita em risco são o valor esperado (receita anual × probabilidade prevista) calculado sobre a base inteira, incluindo clientes usados no treino — não são receita perdida observada.
 
 ### Perfis de Retenção Identificados
 
@@ -221,4 +227,3 @@ Desenvolvido como projeto de portfólio em Data Science & Machine Learning.
 ## 🤝 Contribuições
 
 Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou pull requests.
-# churn-prediction-saas-b2b
