@@ -1,4 +1,4 @@
-# 🔍 Churn Prediction — SaaS B2B
+# 🔍 Churn Prediction & Receita em Risco — SaaS B2B
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-2.x-orange)](https://pandas.pydata.org/)
