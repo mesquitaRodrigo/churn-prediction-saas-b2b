@@ -90,15 +90,17 @@ Features derivadas criadas para o modelo:
 
 ### Métricas do Modelo
 - **ROC-AUC (CV)**: 0.690 ± 0.009 (validação cruzada calculada sobre a base inteira, incluindo o teste)
-- **ROC-AUC (Test)**: 0.671
+- **ROC-AUC (Test)**: 0.667
 - **Acurácia (Test)**: 0.62
-- **Churn — Precisão / Recall / F1 (Test)**: 0.49 / 0.59 / 0.54
+- **Churn — Precisão / Recall / F1 (Test)**: 0.49 / 0.62 / 0.54
 - **Taxa de Churn**: 36.7%
 
+> Métricas confirmadas ao reexecutar o notebook em 10/12/2026 com as dependências fixadas em requirements.txt.
+
 ### Impacto de Negócio
-- **Receita total em risco**: R$ 9.09M/ano
-- **Clientes em alto risco**: 483
-- **Clientes em risco médio/alto**: 1,546
+- **Receita total em risco**: R$ 9.48M/ano
+- **Clientes em alto risco**: 541
+- **Clientes em risco médio/alto**: 1,578
 
 > Os valores de receita em risco são o valor esperado (receita anual × probabilidade prevista) calculado sobre a base inteira, incluindo clientes usados no treino — não são receita perdida observada.
 
@@ -106,11 +108,11 @@ Features derivadas criadas para o modelo:
 
 | Perfil | Clientes | Receita em Risco | Risco Médio |
 |--------|----------|------------------|-------------|
-| 🏆 Alto Valor — CS Dedicado | 269 | R$ 2.69M | 59% |
-| ⚠️ Risco Genérico — Monitorar | 495 | R$ 1.77M | 47% |
-| 😤 Insatisfeito — Suporte Prioritário | 497 | R$ 1.64M | 52% |
-| 💤 Inativo — Campanha de Reativação | 272 | R$ 1.30M | 59% |
-| 🌱 Novo sem Adoção — Onboarding | 13 | R$ 44k | 49% |
+| 🏆 Alto Valor — CS Dedicado | 285 | R$ 2.91M | 60% |
+| ⚠️ Risco Genérico — Monitorar | 507 | R$ 1.87M | 48% |
+| 😤 Insatisfeito — Suporte Prioritário | 503 | R$ 1.69M | 53% |
+| 💤 Inativo — Campanha de Reativação | 270 | R$ 1.31M | 61% |
+| 🌱 Novo sem Adoção — Onboarding | 13 | R$ 45k | 50% |
 
 ---
 
@@ -162,7 +164,7 @@ jupyter lab churn_saas_b2b.ipynb
 - **`shap_summary.png`**: SHAP beeswarm plot — impacto das features
 - **`shap_waterfall.png`**: Explicação individual de cliente em alto risco
 - **`receita_em_risco.png`**: Distribuição do score e receita por plano
-- **`lista_acao_cs.csv`**: Lista de 1,546 clientes em risco para ação imediata
+- **`lista_acao_cs.csv`**: Lista de 1,578 clientes em risco para ação imediata
 
 ---
 
